@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Maquetación con tablas</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        td {
+            border: 1px solid black;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <!-- HEADER -->
+    <tr>
+        <td colspan="5">HEADER</td>
+    </tr>
+
+    <!-- MENU + CONTENIDO -->
+    <tr>
+        <td rowspan="5">MENU</td>
+        <td colspan="4">BANNER</td>
+    </tr>
+
+    <tr>
+        <td colspan="2">GALERIA</td>
+        <td>PUBLICIDAD</td>
+        <td>PUBLICIDAD</td>
+    </tr>
+
+    <tr>
+        <td colspan="2">CONTENIDO PRINCIPAL</td>
+        <td colspan="2">VIDEO</td>
+    </tr>
+
+    <tr>
+        <td>NOTICIA 1</td>
+        <td>NOTICIA 2</td>
+        <td>NOTICIA 3</td>
+        <td>NOTICIA 4</td>
+    </tr>
+
+    <!-- FOOTER -->
+    <tr>
+        <td colspan="4">FOOTER</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
